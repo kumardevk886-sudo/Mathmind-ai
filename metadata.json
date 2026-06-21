@@ -1,0 +1,6 @@
+{
+  "name": "MathMind AI",
+  "description": "Learn. Practice. Solve. Core mathematics learning and solving platform for all ages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
